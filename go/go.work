@@ -1,0 +1,9 @@
+module algorithms-and-datastructures
+
+go 1.21
+use (
+    ./arrays
+    ./linkedlists
+    ./trees
+    ./graphs
+)
